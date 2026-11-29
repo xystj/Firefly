@@ -15,6 +15,7 @@ const categories = await getCategoryList();
 const totalPosts = (await getSortedPostsList()).length;
 const homeUrl = url("/");
 const archiveUrl = url("/archive/");
+const categoriesUrl = url("/categories/");
 
 // 服务端计算初始高亮 pill（首屏无需等 JS）。
 // 查询串筛选（?category=/?tag=/?uncategorized）在静态页构建期不可知，
@@ -22,10 +23,22 @@ const archiveUrl = url("/archive/");
 const pathname = Astro.url.pathname.replace(/\/$/, "");
 const homePath = homeUrl.replace(/\/$/, "");
 const archivePath = archiveUrl.replace(/\/$/, "");
+const categoriesPath = categoriesUrl.replace(/\/$/, "");
 const isHome = pathname === homePath || pathname === "" || pathname === "/";
-const isCategories = pathname === "/categories";
+const isCategories = pathname === categoriesPath;
 const isArchive = pathname === archivePath;
 const postCategory = (currentPostCategory || "").trim();
+
+// 分类详情页 /categories/<分类名>/：从路径解析当前分类（解码中文/空格）
+let pathCategory = "";
+if (pathname.startsWith(`${categoriesPath}/`)) {
+	const segment = pathname.slice(categoriesPath.length + 1).split("/")[0];
+	try {
+		pathCategory = decodeURIComponent(segment);
+	} catch {
+		pathCategory = segment;
+	}
+}
 
 // 返回某个 pill 的初始高亮属性：active（强）或 soft-active（弱，文章页所属分类）
 function initialActive(categoryName: string): {
@@ -35,6 +48,7 @@ function initialActive(categoryName: string): {
 	if (isHome) return categoryName === "" ? { active: true } : {};
 	if (isCategories)
 		return categoryName === "__categories__" ? { active: true } : {};
+	if (pathCategory) return categoryName === pathCategory ? { active: true } : {};
 	if (isArchive) return categoryName === "__archive__" ? { active: true } : {};
 	if (postCategory && categoryName === postCategory) return { soft: true };
 	return {};
@@ -46,6 +60,7 @@ function initialActive(categoryName: string): {
   id="category-bar"
   data-home-path={homeUrl}
   data-archive-path={archiveUrl}
+  data-categories-path={categoriesUrl}
   data-current-post-category={currentPostCategory || ""}
 >
   <div class="category-bar-inner flex gap-2">
@@ -174,14 +189,27 @@ function initialActive(categoryName: string): {
     const pathname = currentUrl.pathname.replace(/\/$/, "");
     const homePath = (bar.getAttribute("data-home-path") || "/").replace(/\/$/, "");
     const archivePath = (bar.getAttribute("data-archive-path") || "/archive").replace(/\/$/, "");
+    const categoriesPath = (bar.getAttribute("data-categories-path") || "/categories/").replace(/\/$/, "");
     const isHome = pathname === homePath || pathname === "" || pathname === "/";
     const isArchive = pathname === archivePath;
-    const isCategories = pathname === "/categories";
+    const isCategories = pathname === categoriesPath;
+
+    // 分类详情页 /categories/<分类名>/：从路径解析当前分类（解码中文/空格）
+    let pathCategory = "";
+    if (pathname.startsWith(`${categoriesPath}/`)) {
+      const segment = pathname.slice(categoriesPath.length + 1).split("/")[0];
+      try {
+        pathCategory = decodeURIComponent(segment);
+      } catch {
+        pathCategory = segment;
+      }
+    }
 
     return {
       isHome,
       isArchive,
       isCategories,
+      pathCategory,
       activeCategory: currentUrl.searchParams.get("category") || "",
       hasTag: currentUrl.searchParams.has("tag"),
       hasUncategorized: currentUrl.searchParams.has("uncategorized"),
@@ -189,7 +217,7 @@ function initialActive(categoryName: string): {
   }
 
   function setActiveCategory(bar: HTMLElement, currentUrl: URL) {
-    const { isHome, isArchive, isCategories, activeCategory, hasTag, hasUncategorized } =
+    const { isHome, isArchive, isCategories, pathCategory, activeCategory, hasTag, hasUncategorized } =
       getCategoryBarState(bar, currentUrl);
     const postCategory = (bar.getAttribute("data-current-post-category") || "").trim();
 
@@ -208,6 +236,15 @@ function initialActive(categoryName: string): {
     if (isCategories) {
       bar.querySelector<HTMLAnchorElement>('.category-pill[data-category-name="__categories__"]')
         ?.setAttribute("data-active", "");
+      return;
+    }
+
+    if (pathCategory) {
+      pills.forEach((pill) => {
+        if (pill.getAttribute("data-category-name") === pathCategory) {
+          pill.setAttribute("data-active", "");
+        }
+      });
       return;
     }
 

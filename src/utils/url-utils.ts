@@ -45,13 +45,9 @@ export function getTagUrl(tag: string): string {
 }
 
 export function getCategoryUrl(category: string | null): string {
-	if (
-		!category ||
-		category.trim() === "" ||
-		category.trim().toLowerCase() === i18n(I18nKey.uncategorized).toLowerCase()
-	)
-		return url("/archive/?uncategorized=true");
-	return url(`/archive/?category=${encodeURIComponent(category.trim())}`);
+	// 空分类统一归入「未分类」分类页
+	const name = category?.trim() || i18n(I18nKey.uncategorized);
+	return url(`/categories/${encodeURIComponent(name)}/`);
 }
 
 export function getDir(path: string): string {

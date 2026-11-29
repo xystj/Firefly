@@ -1,0 +1,86 @@
+---
+import type { GetStaticPaths, Page } from "astro";
+import Pagination from "@/components/common/Pagination.astro";
+import PostPage from "@/components/layout/PostPage.astro";
+import { siteConfig } from "@/config";
+import I18nKey from "@/i18n/i18nKey";
+import { i18n } from "@/i18n/translation";
+import MainGridLayout from "@/layouts/MainGridLayout.astro";
+import { getCategoryList, getSortedPosts } from "@/utils/content-utils";
+import { url } from "@/utils/url-utils";
+
+export const getStaticPaths = (async ({ paginate }) => {
+	const allPosts = await getSortedPosts();
+	const categories = await getCategoryList();
+	const pageSize = siteConfig.pagination.postsPerPage;
+	const uncategorized = i18n(I18nKey.uncategorized);
+
+	return categories.flatMap((category) => {
+		// 「未分类」页面同时匹配空分类与同名分类，其余按分类名精确匹配
+		const posts =
+			category.name === uncategorized
+				? allPosts.filter(
+						(post) =>
+							!post.data.category ||
+							(post.data.category || "").trim() === uncategorized,
+					)
+				: allPosts.filter(
+						(post) => (post.data.category || "").trim() === category.name,
+					);
+
+		return paginate(posts, {
+			params: { category: category.name },
+			pageSize,
+			props: { categoryName: category.name },
+		});
+	});
+}) satisfies GetStaticPaths;
+
+interface Props {
+	page: Page;
+	categoryName: string;
+}
+
+const { page, categoryName } = Astro.props;
+const len = page.data.length;
+const categoriesUrl = url("/categories/");
+
+// 列表页隐藏的 h1：首屏用分类名，后续页追加页码
+const heading =
+	page.currentPage === 1 ? categoryName : `${categoryName} · ${page.currentPage}`;
+---
+
+<MainGridLayout title={categoryName} heading={heading}>
+    {/* 分类标题 */}
+    <div class="card-base px-8 py-6 mb-4">
+        <div class="text-sm text-50 mb-1">
+            <a
+                href={categoriesUrl}
+                class="hover:text-(--primary) transition-colors"
+            >
+                {i18n(I18nKey.categories)}
+            </a>
+            <span class="mx-2 text-30">/</span>
+        </div>
+        <div class="text-2xl font-bold text-(--primary) mb-2">
+            {categoryName}
+        </div>
+        <p class="text-30 text-sm">
+            {page.total} {i18n(I18nKey.postsCount)}
+        </p>
+    </div>
+
+    {/* 文章列表：与首页一致，复用 PostPage 网格卡片 */}
+    <PostPage page={page} />
+
+    {
+        page.total > page.size && (
+            <Pagination
+                class="mx-auto onload-animation"
+                page={page}
+                baseUrl={`/categories/${encodeURIComponent(categoryName)}/`}
+                style={`animation-delay: calc(var(--content-delay) + ${len * 50}ms)`}
+            />
+        )
+    }
+</MainGridLayout>
