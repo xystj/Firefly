@@ -41,10 +41,10 @@ export const siteConfig: SiteConfig = {
 	title: "砂糖小窝",
 
 	// 站点副标题
-	subtitle: "一个小破窝",
+	subtitle: "唔姆",
 
 	// 站点 URL
-	site_url: "https://xyst.de5.net/",
+	site_url: "https://blog.xyst.de5.net/",
 
 	// 站点描述
 	description:
