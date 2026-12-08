@@ -4,7 +4,7 @@ description: 10集全
 published: 2026-12-08
 updated: 2026-12-08
 tags: [番剧]
-image: "https://tu.xytc.de5.net/file/fan/naodong/1796622068808_fm.avif"
+image: "https://tu.xytc.de5.net/file/fan/bianyuan/1796691629010_bianyuan.avif"
 category: "番剧"
 slug: "bianyuan"
 ---
