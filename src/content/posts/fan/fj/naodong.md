@@ -11,44 +11,69 @@ slug: "naodong"
 # 概述
 做着玩的，随便看看就行
 # 列表
-<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 12px; margin: 20px 0;">
+<div style="margin: 20px 0; display: flex; flex-direction: column; gap: 12px;">
 
-  <a href="https://tu.xytc.de5.net/file/fan/naodong/1796617211311_1.mp4" target="_blank" style="display: flex; align-items: center; justify-content: center; background-color: var(--btn-regular-bg); color: var(--btn-content); padding: 12px 10px; border-radius: 8px; text-decoration: none; font-weight: bold; transition: all 0.2s ease;">
-    ▶️ 第 1 集
-  </a>
+  <details style="background-color: var(--card-bg); border: 1px solid var(--line-color); border-radius: 8px; padding: 12px 15px;">
+    <summary style="font-weight: bold; cursor: pointer; color: var(--primary); font-size: 1.1rem;">▶️ 第 1 集</summary>
+    <div style="margin-top: 15px;">
+      <video src="https://tu.xytc.de5.net/file/fan/naodong/1796617211311_1.mp4" controls controlsList="nodownload" oncontextmenu="return false;" preload="metadata" style="width: 100%; border-radius: 8px;"></video>
+    </div>
+  </details>
 
-  <a href="https://tu.xytc.de5.net/file/fan/naodong/1796617205097_2.mp4" target="_blank" style="display: flex; align-items: center; justify-content: center; background-color: var(--btn-regular-bg); color: var(--btn-content); padding: 12px 10px; border-radius: 8px; text-decoration: none; font-weight: bold; transition: all 0.2s ease;">
-    ▶️ 第 2 集
-  </a>
+  <details style="background-color: var(--card-bg); border: 1px solid var(--line-color); border-radius: 8px; padding: 12px 15px;">
+    <summary style="font-weight: bold; cursor: pointer; color: var(--primary); font-size: 1.1rem;">▶️ 第 2 集</summary>
+    <div style="margin-top: 15px;">
+      <video src="https://tu.xytc.de5.net/file/fan/naodong/1796617205097_2.mp4" controls controlsList="nodownload" oncontextmenu="return false;" preload="metadata" style="width: 100%; border-radius: 8px;"></video>
+    </div>
+  </details>
 
-  <a href="https://tu.xytc.de5.net/file/fan/naodong/1796626904893_3.mp4" target="_blank" style="display: flex; align-items: center; justify-content: center; background-color: var(--btn-regular-bg); color: var(--btn-content); padding: 12px 10px; border-radius: 8px; text-decoration: none; font-weight: bold; transition: all 0.2s ease;">
-    ▶️ 第 3 集
-  </a>
+  <details style="background-color: var(--card-bg); border: 1px solid var(--line-color); border-radius: 8px; padding: 12px 15px;">
+    <summary style="font-weight: bold; cursor: pointer; color: var(--primary); font-size: 1.1rem;">▶️ 第 3 集</summary>
+    <div style="margin-top: 15px;">
+      <video src="https://tu.xytc.de5.net/file/fan/naodong/1796626904893_3.mp4" controls controlsList="nodownload" oncontextmenu="return false;" preload="metadata" style="width: 100%; border-radius: 8px;"></video>
+    </div>
+  </details>
 
-  <a href="https://tu.xytc.de5.net/file/fan/naodong/1796629130991_4.mp4" target="_blank" style="display: flex; align-items: center; justify-content: center; background-color: var(--btn-regular-bg); color: var(--btn-content); padding: 12px 10px; border-radius: 8px; text-decoration: none; font-weight: bold; transition: all 0.2s ease;">
-    ▶️ 第 4 集
-  </a>
+  <details style="background-color: var(--card-bg); border: 1px solid var(--line-color); border-radius: 8px; padding: 12px 15px;">
+    <summary style="font-weight: bold; cursor: pointer; color: var(--primary); font-size: 1.1rem;">▶️ 第 4 集</summary>
+    <div style="margin-top: 15px;">
+      <video src="https://tu.xytc.de5.net/file/fan/naodong/1796629130991_4.mp4" controls controlsList="nodownload" oncontextmenu="return false;" preload="metadata" style="width: 100%; border-radius: 8px;"></video>
+    </div>
+  </details>
 
-  <a href="https://tu.xytc.de5.net/file/fan/naodong/1796629343258_5.mp4" target="_blank" style="display: flex; align-items: center; justify-content: center; background-color: var(--btn-regular-bg); color: var(--btn-content); padding: 12px 10px; border-radius: 8px; text-decoration: none; font-weight: bold; transition: all 0.2s ease;">
-    ▶️ 第 5 集
-  </a>
+  <details style="background-color: var(--card-bg); border: 1px solid var(--line-color); border-radius: 8px; padding: 12px 15px;">
+    <summary style="font-weight: bold; cursor: pointer; color: var(--primary); font-size: 1.1rem;">▶️ 第 5 集</summary>
+    <div style="margin-top: 15px;">
+      <video src="https://tu.xytc.de5.net/file/fan/naodong/1796629343258_5.mp4" controls controlsList="nodownload" oncontextmenu="return false;" preload="metadata" style="width: 100%; border-radius: 8px;"></video>
+    </div>
+  </details>
 
-  <a href="https://tu.xytc.de5.net/file/fan/naodong/1796629266052_6.mp4" target="_blank" style="display: flex; align-items: center; justify-content: center; background-color: var(--btn-regular-bg); color: var(--btn-content); padding: 12px 10px; border-radius: 8px; text-decoration: none; font-weight: bold; transition: all 0.2s ease;">
-    ▶️ 第 6 集
-  </a>
+  <details style="background-color: var(--card-bg); border: 1px solid var(--line-color); border-radius: 8px; padding: 12px 15px;">
+    <summary style="font-weight: bold; cursor: pointer; color: var(--primary); font-size: 1.1rem;">▶️ 第 6 集</summary>
+    <div style="margin-top: 15px;">
+      <video src="https://tu.xytc.de5.net/file/fan/naodong/1796629266052_6.mp4" controls controlsList="nodownload" oncontextmenu="return false;" preload="metadata" style="width: 100%; border-radius: 8px;"></video>
+    </div>
+  </details>
 
-  <a href="https://tu.xytc.de5.net/file/fan/naodong/1796617952900_7.mp4" target="_blank" style="display: flex; align-items: center; justify-content: center; background-color: var(--btn-regular-bg); color: var(--btn-content); padding: 12px 10px; border-radius: 8px; text-decoration: none; font-weight: bold; transition: all 0.2s ease;">
-    ▶️ 第 7 集
-  </a>
+  <details style="background-color: var(--card-bg); border: 1px solid var(--line-color); border-radius: 8px; padding: 12px 15px;">
+    <summary style="font-weight: bold; cursor: pointer; color: var(--primary); font-size: 1.1rem;">▶️ 第 7 集</summary>
+    <div style="margin-top: 15px;">
+      <video src="https://tu.xytc.de5.net/file/fan/naodong/1796617952900_7.mp4" controls controlsList="nodownload" oncontextmenu="return false;" preload="metadata" style="width: 100%; border-radius: 8px;"></video>
+    </div>
+  </details>
 
-  <a href="https://tu.xytc.de5.net/file/fan/naodong/1796629426767_8.mp4" target="_blank" style="display: flex; align-items: center; justify-content: center; background-color: var(--btn-regular-bg); color: var(--btn-content); padding: 12px 10px; border-radius: 8px; text-decoration: none; font-weight: bold; transition: all 0.2s ease;">
-    ▶️ 第 8 集
-  </a>
+  <details style="background-color: var(--card-bg); border: 1px solid var(--line-color); border-radius: 8px; padding: 12px 15px;">
+    <summary style="font-weight: bold; cursor: pointer; color: var(--primary); font-size: 1.1rem;">▶️ 第 8 集</summary>
+    <div style="margin-top: 15px;">
+      <video src="https://tu.xytc.de5.net/file/fan/naodong/1796629426767_8.mp4" controls controlsList="nodownload" oncontextmenu="return false;" preload="metadata" style="width: 100%; border-radius: 8px;"></video>
+    </div>
+  </details>
 
-  <a href="https://tu.xytc.de5.net/file/fan/naodong/1796629521874_9.mp4" target="_blank" style="display: flex; align-items: center; justify-content: center; background-color: var(--btn-regular-bg); color: var(--btn-content); padding: 12px 10px; border-radius: 8px; text-decoration: none; font-weight: bold; transition: all 0.2s ease;">
-    ▶️ 第 9 集
-  </a>
+  <details style="background-color: var(--card-bg); border: 1px solid var(--line-color); border-radius: 8px; padding: 12px 15px;">
+    <summary style="font-weight: bold; cursor: pointer; color: var(--primary); font-size: 1.1rem;">▶️ 第 9 集</summary>
+    <div style="margin-top: 15px;">
+      <video src="https://tu.xytc.de5.net/file/fan/naodong/1796629521874_9.mp4" controls controlsList="nodownload" oncontextmenu="return false;" preload="metadata" style="width: 100%; border-radius: 8px;"></video>
+    </div>
+  </details>
 
 </div>
-
-
