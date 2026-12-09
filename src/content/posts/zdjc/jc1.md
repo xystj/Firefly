@@ -23,7 +23,7 @@ pinned: true
     ▶️ 电脑用
   </a>
 
-  <a href="https://tu.xytc.de5.net/file/qqq/1796795540066_UC.mp4" target="_blank" style="display: flex; align-items: center; justify-content: center; background-color: var(--btn-regular-bg); color: var(--btn-content); padding: 12px 10px; border-radius: 8px; text-decoration: none; font-weight: bold; transition: all 0.2s ease;">
+  <a href="https://tu.xytc.de5.net/file/qqq/1796797962710_UC.mp4" target="_blank" style="display: flex; align-items: center; justify-content: center; background-color: var(--btn-regular-bg); color: var(--btn-content); padding: 12px 10px; border-radius: 8px; text-decoration: none; font-weight: bold; transition: all 0.2s ease;">
     ▶️ UC或度盘手机用
   </a>
 
