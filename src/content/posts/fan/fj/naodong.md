@@ -1,7 +1,7 @@
 ---
 title: 脑洞学生会也有洞！
 description: 更新至第9集
-published: 2026-12-07
+published: 2026-12-10
 updated: 2026-12-07
 tags: [番剧]
 image: "https://tu.xytc.de5.net/file/fan/naodong/1796622068808_fm.avif"
