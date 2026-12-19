@@ -35,8 +35,8 @@ pinned: true
 <div class="custom-download-box">
 <div class="custom-download-box__title">📥 解压软件</div>
 <div class="custom-download-box__actions">
-<a href="https://wwbnb.lanzouw.com/b00td1chhg" target="_blank" class="custom-download-btn"><i class="fa7-solid:cloud-arrow-up"></i> 电脑解压软件</a>
-<a href="https://wwbnb.lanzouw.com/b00td1chaj" target="_blank" class="custom-download-btn"><i class="fa7-solid:cloud"></i> 手机解压软件</a>
+<a href="https://wwbnb.lanzoui.com/b00td1chhg" target="_blank" class="custom-download-btn"><i class="fa7-solid:cloud-arrow-up"></i> 电脑解压软件</a>
+<a href="https://wwbnb.lanzoui.com/b00td1chaj" target="_blank" class="custom-download-btn"><i class="fa7-solid:cloud"></i> 手机解压软件</a>
 </div>
 </div>
 
