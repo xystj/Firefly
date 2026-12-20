@@ -24,7 +24,7 @@ export const profileConfig: ProfileConfig = {
 		{
 			name: "Q群和频道",
 			icon: "fa7-brands:qq",
-			url: "https://wwbnb.lanzouw.com/b00tcybfkd",
+			url: "https://wwbnb.lanzoui.com/b00tcybfkd",
 			showName: false,
 		},
 	],

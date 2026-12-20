@@ -98,13 +98,13 @@ export const backgroundWallpaper: BackgroundWallpaperConfig = {
 				{
 					name: "Q群和频道",
 					icon: "fa7-brands:qq",
-					url: "https://wwbnb.lanzouw.com/b00tcybfkd",
+					url: "https://wwbnb.lanzoui.com/b00tcybfkd",
 					showName: true,
 				},
 				{
 					name: "app",
 					icon: "fa7-solid:mobile-screen",
-					url: "https://wwbnb.lanzouw.com/b00tckvu4d",
+					url: "https://wwbnb.lanzoui.com/b00tckvu4d",
 					showName: true,
 				},
 			],
