@@ -1,12 +1,13 @@
 ---
 title: 脑洞学生会也有洞！
-description: 更新至第10集
-published: 2026-12-13
-updated: 2026-12-07
+description: 更新至第11集
+published: 2026-12-20
+updated: 2026-12-20
 tags: [番剧]
 image: "https://tu.xytc.de5.net/file/fan/naodong/1796622068808_fm.avif"
 category: "番剧"
 slug: "naodong"
+pinned: true 
 ---
 # 概述
 做着玩的，随便看看就行
@@ -80,6 +81,13 @@ slug: "naodong"
     <summary style="font-weight: bold; cursor: pointer; color: var(--primary); font-size: 1.1rem;">▶️ 第 10 集</summary>
     <div style="margin-top: 15px;">
       <video src="https://tu.xytc.de5.net/file/fan/naodong/1797127888006_10.mp4" controls controlsList="nodownload" oncontextmenu="return false;" preload="metadata" style="width: 100%; border-radius: 8px;"></video>
+    </div>
+  </details>
+
+  <details style="background-color: var(--card-bg); border: 1px solid var(--line-color); border-radius: 8px; padding: 12px 15px;">
+    <summary style="font-weight: bold; cursor: pointer; color: var(--primary); font-size: 1.1rem;">▶️ 第 11 集</summary>
+    <div style="margin-top: 15px;">
+      <video src="https://tu.xytc.de5.net/file/fan/naodong/1797777469171_11.mp4" controls controlsList="nodownload" oncontextmenu="return false;" preload="metadata" style="width: 100%; border-radius: 8px;"></video>
     </div>
   </details>
 
