@@ -6,8 +6,7 @@ updated: 2026-12-20
 tags: [番剧]
 image: "https://tu.xytc.de5.net/file/fan/naodong/1796622068808_fm.avif"
 category: "番剧"
-slug: "naodong"
-pinned: true 
+slug: "naodong" 
 ---
 # 概述
 做着玩的，随便看看就行
