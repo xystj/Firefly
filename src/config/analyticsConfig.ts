@@ -8,11 +8,11 @@ export const analyticsConfig: AnalyticsConfig = {
 	// Umami 统计配置
 	umamiAnalytics: {
 		// Umami Website ID
-		websiteId: "",
+		websiteId: "948006a2-69fa-41e9-b3c2-5759f2c852f9",
 		// Umami JS地址，支持使用自建
-		scriptUrl: "https://cloud.umami.is/script.js",
+		scriptUrl: "https://xystj.cc.cd/script.js",
 		// Umami 会话回放脚本地址，支持使用自建
-		replaysScriptUrl: "https://cloud.umami.is/recorder.js",
+		replaysScriptUrl: "",
 		// 是否追踪出站链接
 		trackOutboundLinks: true,
 		// 是否收集浏览器性能指标
@@ -44,6 +44,6 @@ export const analyticsConfig: AnalyticsConfig = {
 		//  Hash路由模式, 项目使用History API路由, 所以不必开启默认false
 		hashMode: false,
 		// 是否开启网站录屏功能
-		screenRecord: true,
+		screenRecord: false,
 	},
 };
